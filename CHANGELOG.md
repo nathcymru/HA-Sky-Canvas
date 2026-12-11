@@ -1,5 +1,12 @@
 # Changes
 
+## 0.3.1
+
+> [!WARNING]
+> **Update Home Assistant Core immediately if you run 2026.12.1 or earlier.** Upgrade to **2026.12.2 or later**. Updating this integration alone does **not** patch a running Home Assistant installation. [Official Home Assistant security alert](https://alerts.home-assistant.io/alerts/orjson/)
+
+Sky Canvas now uses Home Assistant Core 2026.12.2 for development and CI. The integration runtime, existing minimum Core version and Lovelace resource URL are unchanged.
+
 ## 0.3.0
 
 - Delay component imports until Home Assistant initializes its final custom-element registry, fixing missing weather-card configuration errors on fresh page loads.

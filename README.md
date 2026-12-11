@@ -1,5 +1,8 @@
 # HA-Sky-Canvas
 
+> [!WARNING]
+> **Update Home Assistant Core immediately if you run 2026.12.1 or earlier.** Upgrade to **2026.12.2 or later**. Updating this integration alone does **not** patch a running Home Assistant installation. [Official Home Assistant security alert](https://alerts.home-assistant.io/alerts/orjson/)
+
 Weather and seasonal house scenes behind your Home Assistant dashboards. A locally rendered sky, a transparent house image and animated weather form three decorative layers beneath the dashboard controls.
 
 Default and Christmas house scenes are included so you can see it working immediately. Replace them with your own house, choose the dashboards where they appear, and schedule additional themes from the **Sky Canvas** settings page.
