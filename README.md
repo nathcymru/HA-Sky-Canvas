@@ -149,7 +149,7 @@ npm ci
 npm run typecheck
 npm test
 npm run build
-python -m pip install homeassistant==2026.10.4 pytest==9.2.0 pytest-asyncio==1.4.1 ruff==0.17.0 Pillow==12.3.0
+python -m pip install homeassistant==2026.12.2 pytest==9.2.0 pytest-asyncio==1.4.1 ruff==0.17.0 Pillow==13.0.0
 python -m pytest
 ruff check custom_components tests/python
 ruff format --check custom_components tests/python
